@@ -1,5 +1,16 @@
-const CACHE_NAME = 'nihongo-hajime-v2';
-const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
+const BUILD_VERSION = 'v3-20261223-1606';
+const CACHE_NAME = BUILD_VERSION.startsWith('__')
+  ? 'nihongo-hajime-v3'
+  : `nihongo-hajime-${BUILD_VERSION}`;
+
+const APP_SHELL = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icon.svg',
+  './icon-192.png',
+  './apple-touch-icon.png',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -33,8 +44,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
           return res;
         })
         .catch(() => caches.match(request).then((cached) => cached || caches.match('./index.html')))
@@ -47,7 +60,7 @@ self.addEventListener('fetch', (event) => {
       (cached) =>
         cached ||
         fetch(request).then((res) => {
-          if (res.ok) {
+          if (res && res.ok) {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           }

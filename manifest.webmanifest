@@ -1,7 +1,7 @@
 {
-  "name": "Nihongo Hajime — Học tiếng Nhật N5",
+  "name": "Nihongo Hajime — Học tiếng Nhật N5–N4",
   "short_name": "Nihongo Hajime",
-  "description": "Ứng dụng học tiếng Nhật cho người mới bắt đầu: Hiragana, Katakana, 100 Kanji N5 kèm chấm nét, SRS, Từ vựng, Ngữ pháp, Hội thoại & Đề thi thử Mini JLPT N5.",
+  "description": "Ứng dụng học & giảng dạy tiếng Nhật N5–N4: Hiragana, Katakana, 214 bộ thủ & Kanji kèm chấm nét, 50 bài Minna no Nihongo, 115 ngữ pháp, 241 mẫu câu, giọng AI ngữ cảnh & đề thi thử JLPT.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",
@@ -11,10 +11,28 @@
   "background_color": "#FAF7F2",
   "icons": [
     {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
       "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
