@@ -1,4 +1,4 @@
-const BUILD_VERSION = 'v3-20261223-1606';
+const BUILD_VERSION = 'v3-20261224-1609';
 const CACHE_NAME = BUILD_VERSION.startsWith('__')
   ? 'nihongo-hajime-v3'
   : `nihongo-hajime-${BUILD_VERSION}`;
@@ -7,9 +7,9 @@ const APP_SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon.svg',
-  './icon-192.png',
-  './apple-touch-icon.png',
+  './icons/icon.svg',
+  './icons/icon-192.png',
+  './icons/apple-touch-icon.png',
 ];
 
 self.addEventListener('install', (event) => {
