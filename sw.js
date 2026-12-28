@@ -1,4 +1,4 @@
-const BUILD_VERSION = 'v3-20261228-0751';
+const BUILD_VERSION = 'v3-20261228-0918';
 const CACHE_NAME = BUILD_VERSION.startsWith('__')
   ? 'nihongo-hajime-v3'
   : `nihongo-hajime-${BUILD_VERSION}`;
