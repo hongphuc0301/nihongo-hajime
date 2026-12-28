@@ -1,7 +1,7 @@
 {
-  "name": "Nihongo Hajime — Học tiếng Nhật N5–N4",
+  "name": "Nihongo Hajime — Học tiếng Nhật N5–N3",
   "short_name": "Nihongo Hajime",
-  "description": "Ứng dụng học & giảng dạy tiếng Nhật N5–N4: Hiragana, Katakana, 214 bộ thủ & Kanji kèm chấm nét, 50 bài Minna no Nihongo, 115 ngữ pháp, 241 mẫu câu, giọng AI ngữ cảnh & đề thi thử JLPT.",
+  "description": "Ứng dụng học & giảng dạy tiếng Nhật N5–N3: Hiragana, Katakana, 214 bộ thủ, 569 Kanji N5–N3 kèm chấm nét, 50 bài Minna, Mimikara N3, giọng AI ngữ cảnh & kho đề thi JLPT.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",
